@@ -5,8 +5,16 @@
     <link>https://purushottamkhakurel.github.io/purushottam-portfolio-v2/blog.html</link>
     <description>Personal notes on cybersecurity, GRC, AI and football by Purushottam Khakurel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 18 Nov 2026 08:00:00 +0545</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 08:34:00 +0545</lastBuildDate>
     <atom:link href="https://purushottamkhakurel.github.io/purushottam-portfolio-v2/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
+    <item>
+      <title>Vendor Offboarding Is a Security Control, Not Just a Contract Ending</title>
+      <link>https://purushottamkhakurel.github.io/purushottam-portfolio-v2/article.html?slug=vendor-offboarding-is-a-security-control</link>
+      <guid isPermaLink="true">https://purushottamkhakurel.github.io/purushottam-portfolio-v2/article.html?slug=vendor-offboarding-is-a-security-control</guid>
+      <description>A practical checklist for closing vendor access, handling retained data and confirming ownership when a third-party relationship ends.</description>
+      <pubDate>Sun, 22 Nov 2026 08:34:00 +0545</pubDate>
+    </item>
+
     <item>
       <title>Football Stats Need Context: What the Numbers Don't Tell You</title>
       <link>https://purushottamkhakurel.github.io/purushottam-portfolio-v2/article.html?slug=football-stats-need-context-before-conclusions</link>
