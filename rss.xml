@@ -5,8 +5,15 @@
     <link>https://purushottamkhakurel.github.io/purushottam-portfolio-v2/blog.html</link>
     <description>Personal notes on cybersecurity, GRC, AI and football by Purushottam Khakurel.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 22 Nov 2026 08:34:00 +0545</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 08:29:34 +0545</lastBuildDate>
     <atom:link href="https://purushottamkhakurel.github.io/purushottam-portfolio-v2/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
+    <item>
+      <title>A Successful Backup Is Not a Successful Recovery</title>
+      <link>https://purushottamkhakurel.github.io/purushottam-portfolio-v2/article.html?slug=backup-success-is-not-recovery-success</link>
+      <guid isPermaLink="true">https://purushottamkhakurel.github.io/purushottam-portfolio-v2/article.html?slug=backup-success-is-not-recovery-success</guid>
+      <description>A practical look at testing restores, defining recovery priorities and collecting evidence that backups can actually support business recovery.</description>
+      <pubDate>Wed, 25 Nov 2026 08:29:34 +0545</pubDate>
+    </item>
     <item>
       <title>Vendor Offboarding Is a Security Control, Not Just a Contract Ending</title>
       <link>https://purushottamkhakurel.github.io/purushottam-portfolio-v2/article.html?slug=vendor-offboarding-is-a-security-control</link>

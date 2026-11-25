@@ -1,5 +1,14 @@
 [
   {
+    "slug": "backup-success-is-not-recovery-success",
+    "title": "A Successful Backup Is Not a Successful Recovery",
+    "date": "2026-11-25",
+    "category": "Cybersecurity",
+    "excerpt": "A practical look at testing restores, defining recovery priorities and collecting evidence that backups can actually support business recovery.",
+    "readingTime": 5,
+    "file": "backup-success-is-not-recovery-success.md"
+  },
+  {
     "slug": "vendor-offboarding-is-a-security-control",
     "title": "Vendor Offboarding Is a Security Control, Not Just a Contract Ending",
     "date": "2026-11-22",
