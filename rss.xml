@@ -2,11 +2,18 @@
 <rss version="2.0">
   <channel>
     <title>Notes by Purushottam</title>
-    <link>https://purushottamkhakurel.github.io/purushottam-portfolio-v2/blog.html</link>
+    <link>https://www.purushottamkhakurel.com.np/blog.html</link>
     <description>Personal notes on cybersecurity, GRC, AI and football by Purushottam Khakurel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 08:29:34 +0545</lastBuildDate>
-    <atom:link href="https://purushottamkhakurel.github.io/purushottam-portfolio-v2/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
+    <lastBuildDate>Sun, 29 Nov 2026 08:06:39 +0545</lastBuildDate>
+    <atom:link href="https://www.purushottamkhakurel.com.np/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
+    <item>
+      <title>Before Scaling an AI Pilot, Decide What Failure Looks Like</title>
+      <link>https://www.purushottamkhakurel.com.np/article.html?slug=ai-pilots-need-a-way-to-measure-failure</link>
+      <guid isPermaLink="true">https://www.purushottamkhakurel.com.np/article.html?slug=ai-pilots-need-a-way-to-measure-failure</guid>
+      <description>A practical approach to evaluating AI pilots with representative examples, meaningful error measures, human review and clear stopping rules.</description>
+      <pubDate>Sun, 29 Nov 2026 08:06:39 +0545</pubDate>
+    </item>
     <item>
       <title>A Successful Backup Is Not a Successful Recovery</title>
       <link>https://purushottamkhakurel.github.io/purushottam-portfolio-v2/article.html?slug=backup-success-is-not-recovery-success</link>

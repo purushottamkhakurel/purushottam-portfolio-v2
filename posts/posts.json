@@ -1,5 +1,14 @@
 [
   {
+    "slug": "ai-pilots-need-a-way-to-measure-failure",
+    "title": "Before Scaling an AI Pilot, Decide What Failure Looks Like",
+    "date": "2026-11-29",
+    "category": "AI",
+    "excerpt": "A practical approach to evaluating AI pilots with representative examples, meaningful error measures, human review and clear stopping rules.",
+    "readingTime": 5,
+    "file": "ai-pilots-need-a-way-to-measure-failure.md"
+  },
+  {
     "slug": "backup-success-is-not-recovery-success",
     "title": "A Successful Backup Is Not a Successful Recovery",
     "date": "2026-11-25",
