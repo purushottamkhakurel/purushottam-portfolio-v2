@@ -5,8 +5,15 @@
     <link>https://www.purushottamkhakurel.com.np/blog.html</link>
     <description>Personal notes on cybersecurity, GRC, AI and football by Purushottam Khakurel.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:54:54 +0545</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:34:40 +0545</lastBuildDate>
     <atom:link href="https://www.purushottamkhakurel.com.np/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
+    <item>
+      <title>A Security Alert Needs an Owner and a Next Step</title>
+      <link>https://www.purushottamkhakurel.com.np/article.html?slug=security-alerts-need-an-owner-and-a-next-step</link>
+      <guid isPermaLink="true">https://www.purushottamkhakurel.com.np/article.html?slug=security-alerts-need-an-owner-and-a-next-step</guid>
+      <description>A practical approach to making security alerts useful through clear ownership, context, response instructions and testing.</description>
+      <pubDate>Wed, 09 Dec 2026 08:34:40 +0545</pubDate>
+    </item>
     <item>
       <title>An Access Review Should Be More Than a List of Names</title>
       <link>https://www.purushottamkhakurel.com.np/article.html?slug=year-end-access-reviews-need-better-questions</link>

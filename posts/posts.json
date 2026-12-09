@@ -1,5 +1,14 @@
 [
   {
+    "slug": "security-alerts-need-an-owner-and-a-next-step",
+    "title": "A Security Alert Needs an Owner and a Next Step",
+    "date": "2026-12-09",
+    "category": "Cybersecurity",
+    "excerpt": "A practical approach to making security alerts useful through clear ownership, context, response instructions and testing.",
+    "readingTime": 5,
+    "file": "security-alerts-need-an-owner-and-a-next-step.md"
+  },
+  {
     "slug": "year-end-access-reviews-need-better-questions",
     "title": "An Access Review Should Be More Than a List of Names",
     "date": "2026-12-06",
