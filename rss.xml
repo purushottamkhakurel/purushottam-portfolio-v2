@@ -5,8 +5,15 @@
     <link>https://www.purushottamkhakurel.com.np/blog.html</link>
     <description>Personal notes on cybersecurity, GRC, AI and football by Purushottam Khakurel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:34:40 +0545</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:38:05 +0545</lastBuildDate>
     <atom:link href="https://www.purushottamkhakurel.com.np/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
+    <item>
+      <title>An AI Answer Is Only as Useful as the Evidence Behind It</title>
+      <link>https://www.purushottamkhakurel.com.np/article.html?slug=ai-answers-need-traceable-evidence</link>
+      <guid isPermaLink="true">https://www.purushottamkhakurel.com.np/article.html?slug=ai-answers-need-traceable-evidence</guid>
+      <description>How to make AI-assisted security questionnaire answers traceable, current and easier for people to verify.</description>
+      <pubDate>Sun, 13 Dec 2026 08:38:05 +0545</pubDate>
+    </item>
     <item>
       <title>A Security Alert Needs an Owner and a Next Step</title>
       <link>https://www.purushottamkhakurel.com.np/article.html?slug=security-alerts-need-an-owner-and-a-next-step</link>
